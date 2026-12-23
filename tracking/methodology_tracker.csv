@@ -1,0 +1,15 @@
+Method_ID,Stage,Track,Primary_Method,Minimal_Alternative,Quantitative_Pass_Gate,Status
+METH-01,Stage 1,Python,ASDF schema traversal + non-linear gwcs,Classical linear FITS RA---TAN CD matrix,< 0.01 px WCS accuracy,Planned
+METH-02,Stage 1,Python,WCS-aware Cutout2D + gc.collect(),Naive NumPy array slicing,Exact corner RA/Dec match,Planned
+METH-03,Stage 2,Python,reproject_adaptive(conserve_flux=True),Bilinear reproject_interp,< 1% integrated flux error,Planned
+METH-04,Stage 2,Python,Background2D (24×24 SigmaClip median),Global scalar median subtraction,Flat residual sky background,Planned
+METH-05,Stage 2,Python,Inverse-variance (1/σ²) F184+F213 stack,50/50 unweighted mean stack,Higher point-source SNR,Planned
+METH-06,Stage 2,Python,Multi-threshold deblending + Kron aperture,Fixed circular aperture,Clean separation in Gum 31,Planned
+METH-07,Stage 3,Python,MJy/sr → Jy → AB mag & σ_m propagation,Unscaled DN counts,Exact unit cancellation,Planned
+METH-08,Stage 3,Python,Asinh Lupton RGB + multi-ext FITS/DS9 export,Linear min-max 8-bit scaling,No core saturation / clipping,Planned
+METH-09,Stage 4,Python,SkyCoord k-d tree Gaia DR3 cross-match,O(N²) nested brute-force loop,Sub-second match runtime,Planned
+METH-10,Stage 4,Python,IRSA/2MASS mid-IR excess validation,Optical-only Gaia filtering,Flags Class I/II YSOs,Planned
+METH-11,Stage 1–2,JavaScript,Streaming ArrayBuffer + Float32Array LUT,ASCII CSV text parsing,< 15 ms parse; NaN masked,Planned
+METH-12,Stage 3–4,JavaScript,Layered Canvas + inverse affine + CustomEvent,Direct DOM coupling / SVG reload,< 0.5 px cursor-to-WCS parity,Planned
+METH-13,Stage 5,Python,"Gaia DR3 parallax distance modulus (μ = 11.99 mag, d ≈ 2.5 kpc)",Ignoring distance / foreground stars,M_F213 = 12.11 for m_F213 = 24.10,Planned
+METH-14,Stage 5,Joint/CI,Deterministic offline mock FITS fixtures + pytest + GitHub Actions CI,Live MAST/IRSA network calls in CI,100% green offline CI & Pages,Planned

@@ -1,0 +1,23 @@
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+
+# Excel lock files & temporary exports
+~$*.xlsx
+~$*.xlsm
+
+# Large media & astronomical data products (store in Google Drive / external storage)
+*.mp4
+*.mkv
+*.mov
+*.fits
+*.fit
+*.asdf
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
