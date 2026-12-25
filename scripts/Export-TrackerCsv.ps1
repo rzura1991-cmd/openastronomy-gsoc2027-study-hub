@@ -15,7 +15,7 @@ if (-not (Test-Path $TrackingDir)) {
     throw "Tracking directory not found: $TrackingDir"
 }
 
-$candidates = Get-ChildItem -Path $TrackingDir -Filter "GSoC2027_Roadmap_v*_with_Methods*.xlsx" |
+$candidates = Get-ChildItem -Path $TrackingDir -Filter "GSoC2027_Roadmap_v*.xlsx" |
     Where-Object { -not $_.Name.StartsWith("~$") } |
     Sort-Object LastWriteTime -Descending
 

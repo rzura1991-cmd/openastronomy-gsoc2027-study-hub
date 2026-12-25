@@ -1,0 +1,9 @@
+1-to-1 Unified 5-Stage Curriculum & Methodology Cross-Walk,,,,,
+"Reconciles legacy sub-stages (1, 2A, 2B, 3, 4) across Python & JavaScript trackers to Stages 1–5",,,,,
+,,,,,
+Unified Stage,Python Modules,JavaScript Modules,Core Scientific & Software Topics,Aligned Methodology IDs (v9),Key Deliverables & Verification
+"Stage 1: Coordinates, WCS & Cutouts",PY-01 to PY-05,JS-01 (js_lab_01.html),"Hierarchical ASDF data models, spherical astrometry, gwcs vs. RA---TAN distortion, Ω_px, ArrayBuffer & JSON WCS schema","METH-01, METH-02","200×200 px Gum 31 cutouts, ESS-PY-01, JS WCS parser"
+"Stage 2: Flux Conservation, Resampling & Stacking",PY-06 to PY-09,JS-02 (js_lab_02–03.js),"reproject_adaptive (conserve_flux=True), SigmaClip + Background2D H II modeling, 1/σ² stacking, Float32Array & 60 fps asinh/ZScale RGB stretch","METH-03, METH-04, METH-09","Conserved MJy/sr cutouts, ESS-PY-02, live canvas stretch controls"
+Stage 3: Aperture Photometry & AB Magnitudes,PY-10,JS-03 (js_lab_04.js),"PSF diffraction limits, deblend_sources, Kron aperture flux integration, Pogson AB calibration (ZP = 8.90), 2D canvas overlays & < 0.5 px WCS hover","METH-05, METH-06, METH-10","47-source AB catalog, ESS-PY-03, gold reticle & cursor readout"
+"Stage 4: Color Indices, Extinction & YSO Cuts",PY-11 (+ PY-14–16),JS-04 (js_lab_05.js),"Broadband IR color indices (F106 − F213), R_V = 3.1 extinction vectors, +1.5 mag YSO selection, Lupton RGB / DS9 export & Pub/Sub CustomEvent linked brushing",METH-08,"Multi-band composite PNG, YSO candidate subset, linked table-canvas filtering"
+"Stage 5: Cross-Matching, Distance Modulus & CI",PY-12 to PY-16,Deploy / CI,"SkyCoord k-d tree matching (ESA Gaia DR3 & NASA/IPAC IRSA), Gum 31 distance modulus (μ = 11.99 mag), offline pytest fixtures & GitHub Pages/Actions CI","METH-07, METH-11, METH-12, METH-13, METH-14","Finder chart, AASTeX PDF, Zenodo DOI, live GitHub Pages deployment"

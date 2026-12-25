@@ -1,0 +1,37 @@
+OpenAstronomy GSoC 2027 — Master Execution Roadmap (Phases 1–4 + Optional Post-Proposal),,,,,,,,
+Phase 1–4 Gantt schedule preserved intact; Unified Stage column added for 1-to-1 cross-reference with Methodology_Tracker,,,,,,,,
+,,,,,,,,
+Task ID,Phase,Unified Stage,Track,Task Title & Scope,Target Date,Est. Hours,Status,Linked Methods
+BASE-01,Baseline,Stage 1,Python,"PY-01 to PY-05: MAST query, ASDF/gwcs inspection & boundary-safe Cutout2D slicing",2026-12-19 00:00:00,4,Completed,"METH-01, METH-02"
+BASE-02,Baseline,Stage 1,Python,ESS-PY-01: Essay on gwcs non-linear distortion vs. RA---TAN tangent projection,2026-12-19 00:00:00,2,Completed,METH-01
+BASE-03,Baseline,Stage 5,Python,REP-PY-01-AAS: AASTeX v7.0.1 manuscript build & Zenodo DOI release setup,2026-12-19 00:00:00,3,Completed,METH-12
+BASE-04,Baseline,Stage 2–3,JavaScript,JS-01 Milestone 1: Gum 31 Source Inspector HTML5 Canvas & reticle live on GitHub Pages,2026-12-19 00:00:00,3.5,Completed,"METH-09, METH-10"
+P1-W1-01,Phase 1,Stage 1,Python,P1-W1 Code Audit: PY-01 to PY-05 & ESS-PY-01 defense walkthrough,2026-12-22 00:00:00,2.5,Completed,"METH-01, METH-02"
+P1-W1-02,Phase 1,Stage 1,JavaScript,JS-LAB-01: ArrayBuffer & JSON WCS schema parser exercise (js_lab_01.html),2026-12-26 00:00:00,2,In Progress,METH-09
+P1-W2-01,Phase 1,Stage 2,Python,P1-W2 Code Audit: PY-06 (reproject_adaptive conserve_flux=True) & PY-07 (Background2D),2026-12-29 00:00:00,3,In Progress,"METH-03, METH-04"
+P1-W2-02,Phase 1,Stage 2,Python,P1-W2 Code Audit: PY-08 (1/σ² F184+F213 inverse-variance detection stack),2027-01-02 00:00:00,2.5,Planned,"METH-04, METH-05"
+P1-W2-03,Phase 1,Stage 2,Python,ESS-PY-02: Speaking-note essay on surface brightness conservation & H II background meshes,2027-01-03 00:00:00,2,Completed,"METH-03, METH-04"
+P1-W3-01,Phase 1,Stage 3–4,Python,"P1-W3 Code Audit: PY-09 to PY-11 (deblend_sources, Kron AB mag, F106-F213 YSO cuts)",2027-01-06 00:00:00,3.5,Planned,"METH-05, METH-06, METH-08"
+P1-W3-02,Phase 1,Stage 3,Python,ESS-PY-03: Speaking-note essay on Kron aperture photometry & Pogson AB calibration,2027-01-08 00:00:00,2,Completed,METH-06
+P1-W3-03,Phase 1,Stage 2,JavaScript,JS-LAB-02: Float32Array non-destructive pixel buffer & NaN mask benchmark,2027-01-09 00:00:00,2,Planned,METH-09
+P1-W4-01,Phase 1,Stage 5,Python,"P1-W4 Code Audit: PY-12 to PY-14 (Gaia DR3 parallax, IRSA cross-match, offline pytest)",2027-01-12 00:00:00,3,Planned,"METH-07, METH-11, METH-13"
+P1-W4-02,Phase 1,Stage 1–5,Milestone,GATE 1 Defense: Full Python pipeline oral exam simulation & JT Scorecard Pass 1,2027-01-15 00:00:00,2.5,Planned,METH-01..08
+P2-W5-01,Phase 2,Stage 2,JavaScript,JS-LAB-03: Real-time 60 fps asinh & ZScale stretch slider controls (js_lab_02-03.js),2027-01-20 00:00:00,3,Planned,METH-09
+P2-W5-02,Phase 2,Stage 2,Python,P2-PY-LAB-02: Flux conservation numerical error audit across interpolation kernels,2027-01-23 00:00:00,2.5,Planned,METH-03
+P2-W6-01,Phase 2,Stage 3,JavaScript,JS-LAB-04: Layered 2D Canvas aperture overlays & < 0.5 px cursor-to-WCS hover readout,2027-01-27 00:00:00,3,Planned,METH-10
+P2-W6-02,Phase 2,Stage 2–3,JavaScript,"JS-ESS-01 (Grouped Phases 1–2): Essay on browser TypedArrays, WCS parity & GPU/Canvas rendering",2027-01-30 00:00:00,2.5,Planned,"METH-09, METH-10"
+P2-W7-01,Phase 2,Stage 4,JavaScript,JS-LAB-05: Pub/Sub CustomEvent store for bidirectional catalog table & canvas linked brushing,2027-02-04 00:00:00,3.5,Planned,"METH-08, METH-10"
+P2-W7-02,Phase 2,Stage 4,Python,P2-PY-LAB-03: Extinction vector sensitivity test (R_V = 3.1 vs. 4.0) on Gum 31 YSO sample,2027-02-07 00:00:00,2.5,Planned,METH-08
+P2-W8-01,Phase 2,Stage 2–4,Milestone,GATE 2 Defense: Interactive web_viewer live demo + JT Scorecard Pass 2,2027-02-12 00:00:00,2.5,Planned,"METH-09, METH-10"
+P3-W9-01,Phase 3,Stage 5,Python,P3-PY-LAB-04: Gaia DR3 zero-point parallax audit & Gum 31 distance modulus (μ = 11.99 mag),2027-02-18 00:00:00,3,Planned,"METH-07, METH-13"
+P3-W9-02,Phase 3,Stage 4,Python,P3-PY-LAB-05: Multi-band Lupton RGB & DS9 region export parity check (PY-14 to PY-16),2027-02-21 00:00:00,2.5,Planned,METH-08
+P3-W10-01,Phase 3,Stage 3–4,JavaScript,"JS-04 Integration: Source-class filter toggles (All, YSO, Galaxy, Star) & JSON schema hardening",2027-02-26 00:00:00,3,Planned,METH-10
+P3-W10-02,Phase 3,Stage 3–5,JavaScript,"JS-ESS-02 (Grouped Phases 3–4): Essay on client-side astronomical UX, accessibility & sonification",2027-03-01 00:00:00,2.5,Planned,METH-10
+P3-W11-01,Phase 3,Stage 5,Python,"P3-PY-ESS-03-ADV: Deep-dive error budget synthesis (Poisson shot noise, SNR, sky variance)",2027-03-06 00:00:00,3,Planned,"METH-06, METH-11"
+P3-W12-01,Phase 3,Stage 1–5,Milestone,GATE 3 Defense: 6-Peer Teach-the-Class oral defense & asynchronous screencast recording,2027-03-12 00:00:00,3.5,Planned,METH-01..13
+P4-W13-01,Phase 4,Stage 5,Python,P4-PY-LAB-04: End-to-end offline pytest coverage audit & synthetic ASDF edge-case tests,2027-03-17 00:00:00,3,Planned,METH-11
+P4-W13-02,Phase 4,Stage 5,Python,ESS-PY-04: Final phase essay on reproducible research software & OpenAstronomy integration,2027-03-20 00:00:00,2.5,Planned,"METH-11, METH-12"
+P4-W14-01,Phase 4,Stage 1–5,Proposal,"Draft OpenAstronomy GSoC 2027 Track 2 Proposal (Architecture, Timeline & Deliverables)",2027-03-24 00:00:00,5,Planned,METH-01..13
+P4-W14-02,Phase 4,Stage 1–5,Proposal,3-Persona Mentor Review critique iteration & JT Scorecard Finalist Pass (>= 80/100),2027-03-27 00:00:00,3,Planned,METH-01..13
+P4-W15-01,Phase 4,Stage 5,Milestone,"GATE 4 Final Submission: Tag v1.x GitHub Release, verify Zenodo DOI & submit GSoC proposal",2027-03-30 00:00:00,2.5,Planned,METH-12
+POST-01,Post-Proposal,Stage 5,Cloud/CI,"MS-POST-01 (Optional Apr 1 – May 24, 2027): Roman Research Nexus + Jdaviz/Imviz cloud benchmark",2027-05-15 00:00:00,6,Optional,METH-14

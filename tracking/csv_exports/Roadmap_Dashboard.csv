@@ -1,0 +1,22 @@
+OpenAstronomy GSoC 2027 — Master Preparation Roadmap & Unified 5-Stage Tracker (v9),,,,
+"Updated Dec 25, 2026 | Reconciles Methodology Mastery Tracker (METH-01 to METH-14) 1-to-1 with Unified Stages 1–5 while preserving Phases 1–4 Gantt Schedule",,,,
+,,,,
+Metric,Formula / Value,Target / Benchmark,Notes,
+Total Roadmap Tasks (Phases 1–4),=COUNTA(Master_Roadmap!A5:A36),32 Core Milestones (+1 Post-Proposal),"Includes Python (PY-01..16), JS (JS-01..04), Labs, Essays & Defenses",
+Completed Tasks,"=COUNTIF(Master_Roadmap!H5:H36, ""Completed"")",Baseline + P1-W1,Track live completion status in Master_Roadmap,
+In Progress Tasks,"=COUNTIF(Master_Roadmap!H5:H36, ""In Progress"")",Active Sprint,Current week active deliverables,
+Total Planned Study Hours,=SUM(Master_Roadmap!G5:G36),89.0 Core Hrs (+6.0 Optional),"Anchored Dec 19, 2026 – Mar 30, 2027 (+ Optional Post-Proposal)",
+Completed Study Hours,"=SUMIF(Master_Roadmap!H5:H36, ""Completed"", Master_Roadmap!G5:G36)",Cumulative Hrs,Auto-calculated from Master_Roadmap,
+Overall Completion %,=B6/B5,"100.0% by Mar 30, 2027",Proposal submission readiness gate,
+Methodology Milestones (v9 Unified 5-Stage),=COUNTA(Methodology_Tracker!A5:A18),14 Methods (Stages 1–5),Updated METH-05..10 to match Unified_5Stage_Crosswalk,
+Mastered Methodology Milestones,"=COUNTIF(Methodology_Tracker!F5:F18, ""Mastered"")",14 / 14 Mastered,Verified via code audit + oral defense,
+,,,,
+,,,,
+Unified 5-Stage Methodology Alignment Summary (v9),,,,
+Unified Stage,Core Python & JS Modules,Methodology IDs (v9),Milestone Count,Mastered Count
+"Stage 1: Coordinates, WCS & Cutouts","PY-01–05, JS-01 (js_lab_01)","METH-01, METH-02","=COUNTIF(Methodology_Tracker!B5:B18, ""Stage 1*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Stage 1*"", Methodology_Tracker!F5:F18, ""Mastered"")"
+"Stage 2: Flux Conservation, Resampling & Stacking","PY-06–09, JS-02 (js_lab_02–03)","METH-03, METH-04, METH-09","=COUNTIF(Methodology_Tracker!B5:B18, ""Stage 2*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Stage 2*"", Methodology_Tracker!F5:F18, ""Mastered"")"
+Stage 3: Aperture Photometry & AB Magnitudes,"PY-10, JS-03 (js_lab_04)","METH-05, METH-06, METH-10","=COUNTIF(Methodology_Tracker!B5:B18, ""Stage 3*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Stage 3*"", Methodology_Tracker!F5:F18, ""Mastered"")"
+"Stage 4: Color Indices, Extinction & YSO Cuts","PY-11, JS-04 (js_lab_05)",METH-08,"=COUNTIF(Methodology_Tracker!B5:B18, ""Stage 4*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Stage 4*"", Methodology_Tracker!F5:F18, ""Mastered"")"
+"Stage 5: Cross-Matching, Distance Modulus & CI","PY-12–16, Deploy","METH-07, METH-13, METH-14","=COUNTIF(Methodology_Tracker!B5:B18, ""Stage 5*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Stage 5*"", Methodology_Tracker!F5:F18, ""Mastered"")"
+Cross-Cutting: Reproducibility & CI Governance,"pytest, GitHub Actions, Zenodo","METH-11, METH-12","=COUNTIF(Methodology_Tracker!B5:B18, ""Cross-Cutting*"")","=COUNTIFS(Methodology_Tracker!B5:B18, ""Cross-Cutting*"", Methodology_Tracker!F5:F18, ""Mastered"")"
