@@ -16,3 +16,7 @@ Pre-configured with **`GSoC2027_Roadmap_v8_with_Methods_Styled.xlsx`** and the a
 git add .
 git commit -m "Sync v8 roadmap workbook and CSV exports"
 ```
+
+## 📚 Syllabus & Unified 5-Stage Cross-Walk
+* **[Unified 5-Stage Cross-Walk (Markdown)](syllabus/Unified_5Stage_Crosswalk.md)** — 1-to-1 curriculum and methodology mapping across Stages 1–5 (PY-01–16 & JS-01–04).
+* **[Unified 5-Stage Cross-Walk (PDF)](syllabus/Unified_5Stage_Crosswalk.pdf)** — Printable landscape reference table for end-of-stage defenses and weekly tracking.
