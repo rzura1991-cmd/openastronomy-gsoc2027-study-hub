@@ -1,9 +1,9 @@
-# OpenAstronomy GSoC 2027 Curriculum & JT Defense Hub (v8 Bundle)
+﻿# OpenAstronomy GSoC 2027 Curriculum & JT Defense Hub (v9 Unified 5-Stage Bundle)
 
-Pre-configured with **`GSoC2027_Roadmap_v8_with_Methods_Styled.xlsx`** and the auto-detecting **`scripts/Export-TrackerCsv.ps1`** script.
+Pre-configured with **`GSoC2027_Roadmap_v9_Unified_5Stage.xlsx`** and the auto-detecting **`scripts/Export-TrackerCsv.ps1`** script.
 
 ## Contents
-* `tracking/GSoC2027_Roadmap_v8_with_Methods_Styled.xlsx` — Styled v8 workbook (includes `METH-13`, `METH-14`, and Stage 5 evaluation/video/oral rows).
+* `tracking/GSoC2027_Roadmap_v9_Unified_5Stage.xlsx` — Unified 5-Stage v9 workbook (synced with the 5-Stage Cross-Walk and CSV exports in `tracking/csv_exports/`).
 * `scripts/Export-TrackerCsv.ps1` — Auto-detects the newest `GSoC2027_Roadmap_v*_with_Methods*.xlsx` (ignoring `~$*` lock files) and exports each sheet to CSV.
 * `tracking/jt_error_ledger.md` — Mentor panel error ledger template.
 * `prompts/Gemini_Live_Voice_Prompts_Master_Aligned_v2.md` — Separated Parts I, II, and III voice prompts.
@@ -14,7 +14,7 @@ Pre-configured with **`GSoC2027_Roadmap_v8_with_Methods_Styled.xlsx`** and the a
 ```powershell
 .\scripts\Export-TrackerCsv.ps1
 git add .
-git commit -m "Sync v8 roadmap workbook and CSV exports"
+git commit -m "Sync v9 Unified 5-Stage roadmap workbook and CSV exports"
 ```
 
 ## 📚 Syllabus & Unified 5-Stage Cross-Walk
