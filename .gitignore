@@ -21,3 +21,7 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Local session notes and handoff folders
+HandOff Summary/
+Notes/

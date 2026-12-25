@@ -4,7 +4,7 @@ Pre-configured with **`GSoC2027_Roadmap_v9_Unified_5Stage.xlsx`** and the auto-d
 
 ## Contents
 * `tracking/GSoC2027_Roadmap_v9_Unified_5Stage.xlsx` — Unified 5-Stage v9 workbook (synced with the 5-Stage Cross-Walk and CSV exports in `tracking/csv_exports/`).
-* `scripts/Export-TrackerCsv.ps1` — Auto-detects the newest `GSoC2027_Roadmap_v*_with_Methods*.xlsx` (ignoring `~$*` lock files) and exports each sheet to CSV.
+* `scripts/Export-TrackerCsv.ps1` — Auto-detects the newest `GSoC2027_Roadmap_v*.xlsx` (ignoring `~$*` lock files) and exports each sheet to CSV.
 * `tracking/jt_error_ledger.md` — Mentor panel error ledger template.
 * `prompts/Gemini_Live_Voice_Prompts_Master_Aligned_v2.md` — Separated Parts I, II, and III voice prompts.
 * `docs/methods/METH-01.md` – `METH-14.md` — Pre-filled 3-bullet trade-off templates.
