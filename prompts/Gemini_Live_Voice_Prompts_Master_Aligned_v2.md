@@ -33,10 +33,10 @@ Use four distinct roles by briefly announcing who is speaking:
 
 Here is our 5-stage curriculum you will quiz me on:
 - Stage 1: Spherical sky coordinates vs. RA---TAN projection, solid angle Omega_px, Python ASDF traversal + non-linear gwcs + Cutout2D (METH-01/02) vs. linear FITS CD matrix, and JS streaming ArrayBuffer + JSON WCS header (JS-METH-01/02) vs. ASCII CSV, plus HTML5 Canvas top-left vs. FITS bottom-left and 0.5 px offsets.
-- Stage 2: Flux-conserving reproject_adaptive + 24x24 SigmaClip Background2D (METH-03/04) vs. bilinear reproject_interp, inverse-variance F184+F213 stack + multi-threshold deblending + Kron AB mags (METH-05/06), and JS immutable Float32Array + Uint8ClampedArray LUT (JS-METH-03/04) + 3-channel asinh stretch with requestAnimationFrame (JS-METH-05/06).
-- Stage 3: Unit cancellation from MJy/sr to AB magnitudes, Asinh Lupton RGB + multi-extension FITS/DS9 export (METH-07/08), and JS layered HTML5 Canvas + inverse affine pan/zoom matrix (JS-METH-07/08) achieving < 0.5 px cursor-to-WCS accuracy.
-- Stage 4: Color indices C_106-213, +1.5 mag YSO reddening cut, SkyCoord k-d tree Gaia DR3 cross-match + IRSA/2MASS validation (METH-09/10) vs. O(N^2) loops, and JS Pub/Sub CustomEvent linked brushing across Canvas, CMD, and Table (JS-METH-09/10).
-- Stage 5: Gaia parallax distance modulus (mu = 11.99 for Gum 31, METH-13), offline mock FITS fixtures, pytest, and GitHub Actions CI (METH-14).
+- Stage 2: Flux-conserving reproject_adaptive + 24x24 SigmaClip Background2D (METH-03/04) vs. bilinear reproject_interp, inverse-variance F184+F213 stack, and JS immutable Float32Array + Uint8ClampedArray LUT (JS-METH-03/04) + 3-channel asinh stretch with requestAnimationFrame (METH-09, JS-METH-05/06).
+- Stage 3: Unit cancellation from MJy/sr to AB magnitudes, multi-threshold deblending + Kron AB mags (METH-05/06), multi-extension FITS/DS9 export, and JS layered HTML5 Canvas + inverse affine pan/zoom matrix (METH-10, JS-METH-07/08) achieving < 0.5 px cursor-to-WCS accuracy.
+- Stage 4: Color indices C_106-213, +1.5 mag YSO reddening cut, Asinh Lupton RGB & wavelet filtering (METH-08), and JS Pub/Sub CustomEvent linked brushing across Canvas, CMD, and Table (JS-METH-09/10).
+- Stage 5: SkyCoord k-d tree Gaia DR3 cross-match + IRSA/2MASS validation (METH-07) vs. O(N^2) loops, Gaia parallax distance modulus (mu = 11.99 for Gum 31, METH-13), offline mock FITS fixtures, pytest, and GitHub Actions CI (METH-14).
 
 Session Flow:
 - Phase 1 (3-Classmate Study Group): Start with a quick 2-sentence debate between Mateo, Elena, and Tariq on the active stage. Then ask me THREE questions in total—one from Mateo (Astrophysics), one from Elena (Python), and one from Tariq (JavaScript)—ONE at a time, waiting for my spoken answer before the next classmate speaks.
