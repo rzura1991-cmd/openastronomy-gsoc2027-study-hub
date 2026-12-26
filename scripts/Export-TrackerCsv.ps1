@@ -1,6 +1,6 @@
-<#
+﻿<#
 .SYNOPSIS
-    Auto-detects the latest GSoC2027_Roadmap_v*_with_Methods*.xlsx workbook
+    Auto-detects the latest GSoC2027_Roadmap_v*.xlsx workbook
     (ignoring Excel temp lock files ~$*) and exports its sheets to CSV files
     for clean Git diffs.
 #>
@@ -20,7 +20,7 @@ $candidates = Get-ChildItem -Path $TrackingDir -Filter "GSoC2027_Roadmap_v*.xlsx
     Sort-Object LastWriteTime -Descending
 
 if (-not $candidates -or $candidates.Count -eq 0) {
-    throw "No GSoC2027_Roadmap_v*_with_Methods*.xlsx workbook found in $TrackingDir"
+    throw "No GSoC2027_Roadmap_v*.xlsx workbook found in $TrackingDir"
 }
 
 $latest = $candidates[0]
