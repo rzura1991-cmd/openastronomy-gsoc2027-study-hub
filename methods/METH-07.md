@@ -1,5 +1,5 @@
-# METH-07: MJy/sr → Jy → AB mag & σ_m propagation
-**Stage:** Stage 3 | **Track:** Python  
+﻿# METH-07: MJy/sr → Jy → AB mag & σ_m propagation
+**Stage:** Stage 5 | **Track:** Python  
 **Minimal Alternative Compared:** Unscaled DN counts  
 **Quantitative Pass Gate:** `Exact unit cancellation`
 

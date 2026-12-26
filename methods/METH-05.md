@@ -1,5 +1,5 @@
-# METH-05: Inverse-variance (1/σ²) F184+F213 stack
-**Stage:** Stage 2 | **Track:** Python  
+﻿# METH-05: Inverse-variance (1/σ²) F184+F213 stack
+**Stage:** Stage 3 | **Track:** Python  
 **Minimal Alternative Compared:** 50/50 unweighted mean stack  
 **Quantitative Pass Gate:** `Higher point-source SNR`
 

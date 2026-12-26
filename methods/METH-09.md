@@ -1,5 +1,5 @@
-# METH-09: SkyCoord k-d tree Gaia DR3 cross-match
-**Stage:** Stage 4 | **Track:** Python  
+﻿# METH-09: SkyCoord k-d tree Gaia DR3 cross-match
+**Stage:** Stage 2 | **Track:** Python  
 **Minimal Alternative Compared:** O(N²) nested brute-force loop  
 **Quantitative Pass Gate:** `Sub-second match runtime`
 

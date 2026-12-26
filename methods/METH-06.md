@@ -1,5 +1,5 @@
-# METH-06: Multi-threshold deblending + Kron aperture
-**Stage:** Stage 2 | **Track:** Python  
+﻿# METH-06: Multi-threshold deblending + Kron aperture
+**Stage:** Stage 3 | **Track:** Python  
 **Minimal Alternative Compared:** Fixed circular aperture  
 **Quantitative Pass Gate:** `Clean separation in Gum 31`
 

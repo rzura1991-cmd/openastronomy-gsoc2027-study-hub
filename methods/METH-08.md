@@ -1,5 +1,5 @@
-# METH-08: Asinh Lupton RGB + multi-ext FITS/DS9 export
-**Stage:** Stage 3 | **Track:** Python  
+﻿# METH-08: Asinh Lupton RGB + multi-ext FITS/DS9 export
+**Stage:** Stage 4 | **Track:** Python  
 **Minimal Alternative Compared:** Linear min-max 8-bit scaling  
 **Quantitative Pass Gate:** `No core saturation / clipping`
 

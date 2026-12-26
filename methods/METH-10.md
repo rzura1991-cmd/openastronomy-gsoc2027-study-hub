@@ -1,5 +1,5 @@
-# METH-10: IRSA/2MASS mid-IR excess validation
-**Stage:** Stage 4 | **Track:** Python  
+﻿# METH-10: IRSA/2MASS mid-IR excess validation
+**Stage:** Stage 3 | **Track:** Python  
 **Minimal Alternative Compared:** Optical-only Gaia filtering  
 **Quantitative Pass Gate:** `Flags Class I/II YSOs`
 
